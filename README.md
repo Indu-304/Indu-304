@@ -7,7 +7,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=700&size=38&pause=1000&color=8B5CF6&center=true&vCenter=true&repeat=false&width=520&height=56&lines=Indusree+Devulapalli" alt="Indusree Devulapalli" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=1000&color=8B5CF6&center=true&vCenter=true&width=460&height=32&lines=Full-Stack+Developer;AI+Agents+%26+MCP+Engineer;Prompt+Engineering+Enthusiast" alt="Full-Stack Developer. AI Agents and MCP Engineer. Prompt Engineering Enthusiast." />
   <br /></br >
-  <a href="https://www.linkedin.com/in/indusree-devulapalli/"><img src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/indusree-devulapalli/"><img src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzlNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzdaIi8+PC9zdmc+" alt="LinkedIn" /></a>
   <a href="mailto:d.indusree@gmail.com"><img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 
