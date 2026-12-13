@@ -5,9 +5,8 @@
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Sora&weight=700&size=38&pause=1000&color=8B5CF6&center=true&vCenter=true&repeat=false&width=520&height=56&lines=Indusree+Devulapalli" alt="Indusree Devulapalli" />
-  <br />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=1000&color=8B5CF6&center=true&vCenter=true&width=460&height=32&lines=Full-Stack+Developer;AI+Agents+%26+MCP+Engineer;Prompt+Engineering+Enthusiast" alt="Full-Stack Developer. AI Agents and MCP Engineer. Prompt Engineering Enthusiast." />
-  <br />
+  <br /></br >
   <a href="https://www.linkedin.com/in/indusree-devulapalli/"><img src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:d.indusree@gmail.com"><img src="https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
