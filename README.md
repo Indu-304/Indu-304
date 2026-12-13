@@ -1,6 +1,6 @@
 <!-- HEADER -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:8B5CF6,100:C4B5FD&height=160&section=header" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:8B5CF6,100:C4B5FD&height=140&section=header" alt="" width="100%" />
 </div>
 
 <div align="center">
@@ -14,7 +14,7 @@
 
 <br />
 
-## Featured Projects
+<!-- ## Featured Projects
 
 ### [ZenSift](https://github.com/Indu-304/ZenSift)
 
@@ -28,9 +28,9 @@
 
 <img src="https://img.shields.io/badge/Python-8B5CF6?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/OpenCV-8B5CF6?style=flat-square" alt="OpenCV" /> <img src="https://img.shields.io/badge/dlib-8B5CF6?style=flat-square" alt="dlib" /> <img src="https://img.shields.io/badge/FER-8B5CF6?style=flat-square" alt="FER" /> <img src="https://img.shields.io/badge/PyAudio-8B5CF6?style=flat-square" alt="PyAudio" />
 
-<br />
+<br /> 
 
-## Tech Stack
+## Tech Stack-->
 
 <div align="center">
 
